@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="1000" height="520" fill="#f7f9fb"/>
+  <rect x="0.5" y="0.5" width="999" height="519" fill="none" stroke="#dfe6ee"/>
+
+  <!-- 顶部工具条（示意） -->
+  <g font-size="11" fill="#8a97a5">
+    <circle cx="34" cy="26" r="5" fill="#c6d2de"/>
+    <text x="48" y="30">快速配置</text>
+    <text x="118" y="30">参数对比</text>
+    <text x="188" y="30">重定位</text>
+    <text x="252" y="30">遥控控制</text>
+    <text x="326" y="30">日志下载</text>
+    <text x="400" y="30">在线升级</text>
+    <text x="474" y="30">激光标定</text>
+    <text x="548" y="30">修改信息</text>
+  </g>
+  <line x1="0" y1="46" x2="1000" y2="46" stroke="#e4eaf1"/>
+
+  <!-- 左：车号列表 -->
+  <rect x="24" y="64" width="300" height="430" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="40" y="88" font-size="12" fill="#5d6b7a">LMR (1)</text>
+  <line x1="24" y1="100" x2="324" y2="100" stroke="#eef2f6"/>
+  <rect x="32" y="110" width="284" height="52" rx="4" fill="#eef6f8" stroke="#cfe4ea"/>
+  <circle cx="52" cy="136" r="9" fill="#d7dee6"/>
+  <text x="72" y="132" font-size="13" font-weight="600" fill="#22313f">车号 0000</text>
+  <text x="72" y="150" font-size="11" fill="#8a97a5">在线</text>
+
+  <!-- 右键菜单 -->
+  <rect x="120" y="170" width="184" height="216" rx="4" fill="#ffffff" stroke="#dbe3ec"/>
+  <g font-size="12" fill="#37475a">
+    <text x="136" y="192">移除设备</text>
+    <text x="136" y="216">重新登录</text>
+    <text x="136" y="240">复制IP</text>
+    <text x="136" y="264">复制车号</text>
+    <text x="136" y="288">修改AMR类型</text>
+    <text x="136" y="312" font-weight="600" fill="#0f766e">修改电池序列号</text>
+    <text x="136" y="336">开通软件许可证明</text>
+  </g>
+  <line x1="128" y1="220" x2="296" y2="220" stroke="#f0f4f8"/>
+  <line x1="128" y1="276" x2="296" y2="276" stroke="#f0f4f8"/>
+  <rect x="126" y="296" width="172" height="22" rx="11" fill="none" stroke="#e8604c" stroke-width="1.4"/>
+  <!-- 指示箭头 -->
+  <path d="M312 307 L352 307" stroke="#e8604c" stroke-width="1.4" fill="none"/>
+  <path d="M352 307 l-7 -4 v8 z" fill="#e8604c"/>
+  <text x="330" y="290" font-size="10.5" fill="#e8604c" text-anchor="start">先升级 BMS</text>
+
+  <!-- 右：基本信息面板 -->
+  <rect x="352" y="64" width="624" height="430" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="370" y="88" font-size="12" fill="#5d6b7a">基本信息</text>
+  <line x1="352" y1="100" x2="976" y2="100" stroke="#eef2f6"/>
+  <g font-size="12" fill="#8a97a5">
+    <text x="372" y="126">IP 地址</text>
+    <text x="372" y="154">平台在线状态</text>
+    <text x="372" y="182">RCS 地址</text>
+    <text x="372" y="210">导航方式</text>
+    <text x="372" y="238">地图信息</text>
+    <text x="372" y="266">定位信息</text>
+    <text x="372" y="294">驱动状态</text>
+  </g>
+  <g font-size="12" fill="#37475a">
+    <text x="560" y="126">已脱敏</text>
+    <text x="560" y="154" fill="#e8604c">在线</text>
+    <text x="560" y="182">已脱敏</text>
+    <text x="560" y="210">Erro</text>
+    <text x="560" y="238">—</text>
+    <text x="560" y="266">(0mm, 0mm, 0°) / 1000deg</text>
+    <text x="560" y="294">关闭</text>
+  </g>
+  <line x1="352" y1="316" x2="976" y2="316" stroke="#eef2f6"/>
+
+  <!-- 写入说明 -->
+  <rect x="372" y="336" width="584" height="130" rx="6" fill="#f2f8f9" stroke="#d6e7ea"/>
+  <g font-size="12.5" fill="#2c3e50">
+    <text x="392" y="362" font-weight="600">修改电池序列号</text>
+    <text x="392" y="390" font-size="12" fill="#5d6b7a">1. 从售后出厂信息或 AGV 日志取得正式序列号</text>
+    <text x="392" y="412" font-size="12" fill="#5d6b7a">2. 粘贴到文本框，确认无空格、换行与全角字符</text>
+    <text x="392" y="434" font-size="12" fill="#5d6b7a">3. 写入后提示「修改成功」即告警消除</text>
+    <text x="392" y="456" font-size="12" fill="#c2410c">失败时不要反复重试，先下载 AGV 日志交售后</text>
+  </g>
+
+  <text x="24" y="512" font-size="10.5" fill="#a3b0bd">操作示意：车号、地址等现场标识已替换为占位或脱敏值</text>
+</svg>

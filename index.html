@@ -39,13 +39,13 @@
               <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
             </svg>
             <input id="searchInput" type="search" placeholder="搜索文档：超时、定位漂移、ttyUSB、验收…" aria-label="搜索知识库文档">
-            <p class="search-hint" id="searchHint">共 32 篇文档 · 输入关键词即可过滤</p>
+            <p class="search-hint" id="searchHint">共 33 篇文档 · 输入关键词即可过滤</p>
           </div>
         </div>
 
         <aside class="hero-side">
           <dl>
-            <dt>收录</dt><dd>32 篇文档</dd>
+            <dt>收录</dt><dd>33 篇文档</dd>
             <dt>方向</dt><dd>实施 / 通信 / 地图 / 配置 / 硬件 / 排障</dd>
             <dt>适用</dt><dd>CentOS 7.8 · RCS 3.x/4.x · 潜伏叉车</dd>
             <dt>维护</dt><dd>一线实施工程师，持续更新</dd>
@@ -88,7 +88,7 @@
         </button>
 
         <button class="cat-card" type="button" data-cat="硬件与外设">
-          <div class="cat-top"><span class="cat-num">05</span><span class="cat-count">2 篇</span></div>
+          <div class="cat-top"><span class="cat-num">05</span><span class="cat-count">3 篇</span></div>
           <h3>硬件与外设</h3>
           <p>串口 CAN 设备命名、外设对接（呼叫器、自动门、电梯）相关现场问题。</p>
         </button>
@@ -118,10 +118,24 @@
         <button class="chip-btn" type="button" data-cat="配置与工具">配置与工具</button>
         <button class="chip-btn" type="button" data-cat="硬件与外设">硬件与外设</button>
         <button class="chip-btn" type="button" data-cat="排障方法">排障方法</button>
-        <span class="filter-meta" id="filterMeta">显示 32 / 32</span>
+        <span class="filter-meta" id="filterMeta">显示 33 / 33</span>
       </div>
 
       <div class="notes" id="notesList">
+        <a class="note-row" href="posts/vendor/v28.html" data-cat="硬件与外设"
+           data-text="AGV 电池随机序列号异常处理 硬件与外设 电池序列号 序列号报错 BMS 组件 MapStudioPro 修改电池序列号 ls_proto_get_argument_cmd AGV 日志 换电池 出厂信息 序列号写入 告警消除">
+          <div class="note-side">
+            <span class="note-cat">硬件与外设</span>
+            <span class="note-date">2026-12-04</span>
+          </div>
+          <div class="note-main">
+            <h3>AGV 电池随机序列号异常处理</h3>
+            <p>电池序列号报错时，车辆读到的序列号与实物不符、随机变化或为空，持续告警会直接影响运行。先查清是换电、BMS 升级还是格式问题，再按「取号—升级—写入—确认」四步恢复。</p>
+            <div class="note-tags"><span>电池序列号</span><span>BMS</span><span>MapStudioPro</span></div>
+          </div>
+          <span class="note-arrow">→</span>
+        </a>
+
         <a class="note-row" href="posts/vendor/v27.html" data-cat="实施部署"
            data-text="现场地面勘测与整改要点 实施部署 地面勘测 地面整改 平整度 地面起伏 路面坡度 水准仪 激光水平仪 靠尺塞尺 莫氏硬度 摩擦系数 地面固化 环氧修补 STU Q1P CTU">
           <div class="note-side">
@@ -607,6 +621,11 @@
             <td>不知道从哪开始查、现场信息一团乱</td>
             <td>分层定位与证据采集</td>
             <td><a href="posts/troubleshooting-layers.html">通用分层法 →</a></td>
+          </tr>
+          <tr>
+            <td>电池序列号报错，读到乱码、随机变化或为空</td>
+            <td>换电后未写入、BMS 版本、序列号格式</td>
+            <td><a href="posts/vendor/v28.html">序列号写入 →</a></td>
           </tr>
           <tr>
             <td>新项目进场，担心交付漏项</td>
